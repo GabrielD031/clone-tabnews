@@ -1,5 +1,5 @@
 function Home() {
-    return <h1>Está pagina foi gerada para melhor pessoa do mundo!! 😉 </h1>
+    return <h1>A Nina ta querendo carinho!! </h1>
 }
 
 export default Home;
